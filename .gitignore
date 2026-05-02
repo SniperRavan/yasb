@@ -1,0 +1,24 @@
+# YASB logs
+*.log
+yasb.log*
+logs/
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.orig
+*.tmp
+*~
+
+# Windows junk
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python cache, if any plugin/tool creates it
+__pycache__/
+*.pyc
